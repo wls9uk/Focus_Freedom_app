@@ -1,0 +1,47 @@
+Yes, absolutely. That's a fantastic idea to visually reinforce the "Signal vs. Noise" concept and make the application more engaging.
+
+Adding themed background images to the columns is primarily a CSS task. We can update the prompt to include this specific styling instruction.
+
+Here is the updated section for your Replit prompt. You can add this to the "Styling (CSS)" part of the previous prompt.
+
+-----
+
+### **Updated Replit Prompt Section**
+
+**4. Styling (CSS) - *[ADDITIONS FOR BACKGROUND IMAGES]*:**
+
+  * **Themed Column Backgrounds:**
+
+      * Apply a background image to both the "Signal" and "Noise" columns to enhance the theme.
+      * **For the "Signal" column:** Use a background image that evokes focus, clarity, or a clear path forward. Examples: a sharp mountain peak, a straight, open road, or a clear sky.
+      * **For the "Noise" column:** Use a background image that suggests distraction, chaos, or lack of focus. Examples: blurry city lights (bokeh), abstract static, or a dense, tangled forest.
+
+  * **Ensure Text Readability (Crucial):**
+
+      * To make sure the task text is perfectly readable over the images, apply a semi-transparent dark overlay on top of each background image.
+      * **CSS Implementation:** Use a `linear-gradient` overlay. For example:
+        ```css
+        .signal-column {
+          background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('path/to/signal-image.jpg');
+          background-size: cover;
+          background-position: center;
+        }
+        ```
+      * The text color for tasks within the columns should be white or a very light color to create high contrast against the darkened image background.
+
+-----
+
+### **How to Find and Use Images**
+
+1.  **Find Royalty-Free Images:** Go to websites like **Unsplash**, **Pexels**, or **Pixabay**. These offer high-quality images that are free to use.
+
+      * **Search terms for "Signal":** `focus`, `clarity`, `mountain peak`, `path`, `bullseye`, `calm water`.
+      * **Search terms for "Noise":** `blur`, `bokeh`, `static`, `crowd`, `abstract`, `chaos`.
+
+2.  **Add Images to Your Replit Project:**
+
+      * Download the two images you choose.
+      * In your Replit workspace, simply drag and drop the image files into the file explorer on the left. You can even create an `images` folder to keep things organized.
+      * In your `style.css` file, update the `url()` path to point to the images you uploaded (e.g., `url('signal-image.jpg')` or `url('images/noise-image.jpg')`).
+
+By adding this instruction, your app will not only be functional but also visually striking and more effective at communicating its core purpose.

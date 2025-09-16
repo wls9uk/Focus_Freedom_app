@@ -1,0 +1,63 @@
+Of course. That's an excellent concept for a productivity app, based on the well-known "Signal vs. Noise" framework.
+
+Here is a detailed and structured prompt that you can use in Replit's AI chat or as a guide for building the app yourself. This prompt elaborates on your idea, adding specific technical details and user experience features that will lead to a more complete and functional application.
+
+---
+
+### **Replit App Prompt: "Signal vs. Noise" Daily Task Manager**
+
+**Project Goal:**
+Build a simple, clean, and intuitive daily task management web app called "Signal vs. Noise." The app's primary purpose is to help users focus on high-impact tasks ("Signal") that must be done today, while setting aside less urgent tasks ("Noise"). The app should also display a daily inspirational quote to motivate the user.
+
+**Core Technologies:**
+* **HTML:** For the structure and content.
+* **CSS:** For styling and layout.
+* **JavaScript:** For all functionality, including task management and API calls.
+
+**Feature Breakdown:**
+
+**1. UI and Layout:**
+* **Header:** A clean header at the top with the app title, "Signal vs. Noise," and today's date.
+* **Quote Section:** Below the header, a dedicated section to display the daily inspirational quote and its author.
+* **Main Content Area:** The main area should be divided into two distinct, side-by-side columns using CSS Flexbox or Grid.
+    * **Column 1: "Signal (Must Do Today)"**
+        * This column will contain the high-priority tasks.
+        * Visually, it should be more prominent.
+        * Include a small subtitle: "80% of your focus belongs here."
+    * **Column 2: "Noise (Can Wait)"**
+        * This column will contain lower-priority tasks.
+        * Visually, it can be slightly more subdued than the Signal column.
+* **Task Input Form:**
+    * Positioned above the two columns.
+    * It should contain a text input field with a placeholder like "Enter a new task..."
+    * Include a dropdown or radio buttons to select whether the task is "Signal" or "Noise."
+    * An "Add Task" button to submit the new task.
+
+**2. Task Functionality (JavaScript):**
+* **Adding Tasks:** When the user clicks "Add Task," the new task should appear as an item in the corresponding column. The input field should clear itself.
+* **Task Items:** Each task item in the list should be a distinct element containing:
+    * The task description text.
+    * A checkbox to mark the task as complete.
+    * A "Delete" button (e.g., an 'X' icon) to remove the task.
+* **Completing Tasks:** When a user clicks the checkbox, the task item's appearance should change to indicate completion (e.g., text gets a strikethrough, and the item's opacity is reduced). The completed status should be saved.
+* **Deleting Tasks:** Clicking the delete button should permanently remove the task from the list.
+* **Data Persistence:** Use the browser's `localStorage` to save all tasks. This ensures that when the user closes or refreshes the page, their tasks (including their text, column, and completion status) are reloaded exactly as they left them.
+* **(Optional - Advanced) Drag-and-Drop:** Implement drag-and-drop functionality to allow users to easily move tasks between the "Signal" and "Noise" columns.
+
+**3. Daily Inspirational Quote Functionality (JavaScript):**
+* Use a free public API to fetch a random quote. A good choice is `https://api.quotable.io/random`.
+* Fetch a new quote once per day. When the app loads, check `localStorage` to see if a quote was already fetched for the current date.
+    * If yes, display that quote.
+    * If no (or if it's a new day), make an API call to get a new quote, display it, and save the quote and the current date to `localStorage`.
+
+**4. Styling (CSS):**
+* Use a minimalist, clean, and modern design.
+* Choose a simple and readable font.
+* The visual distinction between "Signal" and "Noise" columns is important. Use subtle background colors or borders to differentiate them.
+* Ensure the app is responsive, so it is usable on both desktop and mobile devices.
+* Buttons and interactive elements should have hover and focus states for better user experience.
+
+**Suggested File Structure (Standard for Replit):**
+* `index.html`
+* `style.css`
+* `script.js`
